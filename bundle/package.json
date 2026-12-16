@@ -1,0 +1,35 @@
+{
+  "name": "@local/dsh-symposium",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Symposium (会饮): a moderated multi-speaker discussion mode for DeepSeek Harness.",
+  "engines": { "dsh": ">=0.3.0-rc.1 <0.4.0" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "examples",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  }
+}

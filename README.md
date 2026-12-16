@@ -6,7 +6,7 @@
 
 ## 安装
 
-1. 克隆这个仓库，检出 `v0.2.0`，或下载该版本的 `.tgz` 安装包。
+1. 下载 [v0.2.0 安装包](https://raw.githubusercontent.com/WilisonKing/Symposium/d21d7bddbe7fc256d6ce11806dcc23a08cd793d7/local-dsh-symposium-0.2.0.tgz)，或者克隆这个仓库并检出 `v0.2.0`。
 2. 在 DSH 打开「插件 → 添加插件」。使用源码时选仓库下的 `bundle` 目录，使用安装包时填写 `.tgz` 的绝对路径或下载地址。
 3. 新建会话，在模式选择器里选「会饮 / Symposium」，再点输入框旁的「会饮配置」。
 

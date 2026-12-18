@@ -1,9 +1,13 @@
 {
-  "name": "@local/dsh-symposium",
-  "version": "0.2.0",
-  "private": true,
+  "name": "dsh-symposium",
+  "version": "0.2.1",
   "type": "module",
   "description": "Symposium (会饮): a moderated multi-speaker discussion mode for DeepSeek Harness.",
+  "repository": { "type": "git", "url": "git+https://github.com/WilisonKing/Symposium.git", "directory": "bundle" },
+  "homepage": "https://github.com/WilisonKing/Symposium#readme",
+  "bugs": { "url": "https://github.com/WilisonKing/Symposium/issues" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "keywords": ["deepseek-harness", "dsh-plugin", "symposium", "multi-agent", "discussion", "code-review"],
   "engines": { "dsh": ">=0.3.0-rc.1 <0.4.0" },
   "exports": {
     ".": "./index.js",

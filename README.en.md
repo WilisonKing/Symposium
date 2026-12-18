@@ -4,13 +4,27 @@
 
 Symposium is a multi-role discussion plugin for DeepSeek Harness. In Symposium mode, the chair invites roles to review independently or speak in sequence, depending on the scenario. The conversation keeps each role's original replies, the round markers, and the chair's comparison table. You decide which recommendations to adopt.
 
-The current release is **v0.2.0**, verified on **DSH Desktop 0.3.0-rc.1**. The package declares compatibility with `>=0.3.0-rc.1 <0.4.0`. See the [changelog](CHANGELOG.md) for release and verification notes.
+The current release is **v0.2.1**. The package declares compatibility with `>=0.3.0-rc.1 <0.4.0`. See the [changelog](CHANGELOG.md) for release and verification notes.
 
 ## Install
 
-1. Download the [v0.2.0 installer](https://raw.githubusercontent.com/WilisonKing/Symposium/d21d7bddbe7fc256d6ce11806dcc23a08cd793d7/local-dsh-symposium-0.2.0.tgz), or clone this repository and check out `v0.2.0`.
-2. In DSH, open **Plugins → Add plugin**. For a source install, select the `bundle` directory. For a package install, enter the local `.tgz` path or its download URL.
-3. Start a new session, select **Symposium (会饮)**, and open **会饮配置** beside the message composer.
+### Recommended npm installation
+
+Open **Plugins → Add plugin** in DSH, enter the package name below, select the official npm registry or the mainland China mirror, then install and enable Symposium.
+
+```text
+dsh-symposium
+```
+
+To pin this release, enter `dsh-symposium@0.2.1`. If a mirror has not synchronized a new release yet, choose the official npm registry.
+
+If you installed `@local/dsh-symposium`, remove the old package through the Plugins page before installing the new name to avoid duplicate preset registrations. Your workspace and personal scenarios stay in their original directories.
+
+Start a new session, select **Symposium (会饮)**, and open **会饮配置** beside the message composer.
+
+### Source and offline installation
+
+Clone this repository and check out `v0.2.1`, then select its `bundle` directory in **Add plugin**. Alternatively, download the [npm package archive](https://registry.npmjs.org/dsh-symposium/-/dsh-symposium-0.2.1.tgz) and enter its absolute path or URL. The previous installer is retained on the `release-assets` branch.
 
 A directory install links to the source directory. To upgrade, check out the new tag in that directory, then reload the plugin or restart DSH. For a package install, remove the old version from the Plugins page and add the new package.
 

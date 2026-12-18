@@ -1,4 +1,4 @@
-﻿# Symposium (会饮) bundle patch.
+# Symposium (会饮) bundle patch.
 #
 # Two parts:
 #   1. The Host plugin row, providing `symposium_roster`, `symposium_round`, and the
@@ -13,7 +13,7 @@
 # session is the chair, a `subagent`-origin child is a role.
 - insert:
     - id: symposium
-      name: '@local/dsh-symposium'
+      name: 'dsh-symposium'
 
     - id: preset-symposium
       name: '@deepseek-ai/dsh-agent-preset'

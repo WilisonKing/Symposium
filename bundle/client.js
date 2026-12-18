@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-symposium',
+  id: 'dsh-symposium',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -13,7 +13,7 @@ window.__ModuleLoader__.load({
     const PROGRESS_KIND = 'symposium-round-progress'
     /** The Chat renderer key this plugin owns. */
     const KIND = 'symposium-speech'
-    /** The right-sidebar tab type this plugin owns. */
+    /** Keep the existing tab identity so saved layouts survive the npm package rename. */
     const TAB_ID = '@local/dsh-symposium/roles'
     const TAB_KIND = 'symposium-roles'
     const PRESET_ID = 'symposium'

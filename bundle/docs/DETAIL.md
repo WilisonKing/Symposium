@@ -1,6 +1,8 @@
-# Symposium v0.2.0
+# Symposium v0.2.1
 
 Symposium adds a discussion mode to DeepSeek Harness. The chair convenes the enabled roles, summarizes their views in a comparison table, and leaves decisions to you. Speeches and round markers stay in the conversation history.
+
+Install `dsh-symposium` in **Plugins → Add plugin** using the npm registry or the mainland China mirror. If you have `@local/dsh-symposium`, remove that package before installing the new package. Your scenario files remain in their original directories.
 
 ## Start a discussion
 
